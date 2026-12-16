@@ -17,7 +17,7 @@ Node 20+. Установите с https://nodejs.org или через nvm.
 ### Клонирование и сборка
 
 ```sh
-git clone <repo> kestrel
+git clone https://github.com/alahakbar1120-beep/kestrel.git kestrel
 cd kestrel
 cargo build
 ```
@@ -76,7 +76,7 @@ pkg install rust nodejs git
 3. Склонируйте проект и соберите:
 
 ```sh
-git clone <repo> kestrel
+git clone https://github.com/alahakbar1120-beep/kestrel.git kestrel
 cd kestrel
 cargo build --release
 ```
